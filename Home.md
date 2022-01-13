@@ -67,7 +67,7 @@ Posts in the main view (Planner/Diary) can be set to any status, with the except
 
 ### Filters
 
-### Status
+#### Status
 
 Each post status can be selectively hidden in the main view by toggling the ON/OFF switch next to a Post Status.
 
