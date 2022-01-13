@@ -2,7 +2,7 @@
 ## The professional editorial calendar for WordPress.
 
 ### Table of Contents
-- Quick Start(#quick-start)
+- [Quick Start](#quick-start)
 - [Views](#views)
     - [Planner/Calendar](#planner-calendar)
     - [Diary/List](#diary-list)
