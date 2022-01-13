@@ -61,7 +61,7 @@ Posts in this area can also be marked as Private. (**MAKE SURE THIS STIL MAKES S
     - Something else right?
     - Trash post
 
-### Quick Editor {#editor}
+### Quick Editor
 
 The *Quick Editor* lets you change basic post details without directly from the Planner or Diary. Editable data includes the post date/time, post status, *COMMENTS ON/OFF?*, Categories and Tags, and the post excerpt.
 
