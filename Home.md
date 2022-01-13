@@ -12,7 +12,7 @@
     - [View Mode](#view-mode)
     - [Filters](#filters)
         - [Post Status](#post-status)
-- 
+- [Quick Editor](#quick-editor)
 ---
 ### Quick Start
 
