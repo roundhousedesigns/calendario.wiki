@@ -6,7 +6,7 @@
 - [Views](#views)
     - [Planner (Calendar)](#calendar)
     - [Diary (List)](#list)
-- [Sidebar] (#sidebar)   
+- [Sidebar](#sidebar)   
     - [Unscheduled Drafts](#unscheduled)
     - [View Mode](#view-mode)
     - [Filters](#filters)
