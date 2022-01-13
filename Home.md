@@ -12,36 +12,36 @@
     - [Filters](#filters)
         - [Post Status](#post-status)
 ---
-### Quick Start {#quick-start}
+### Quick Start
 
 Posts are arranged visually on the calendar. To change a post's date (past, present, or future), simply drag it to another date, or to the **Unscheduled Drafts** list.
 
 Use the **Unscheduled Drafts** list to manage posts you'd like to keep unpublished. Use it for notes, post ideas, as a staging area -- anything you'd like! Posts in this area will be held from publication. Posts that are already public or are scheduled ("future") will automatically become drafts.
 
-### Views {#views}
+### Views
 
 There are 2 main views: The *Planner* (weekly/monthly) and the *Diary* (list). Both views are fully drag-and-droppable, with a customizable date range.
 
 To change views, click the desired view's icon in th's top section.
 
-#### Planner/Calendar {#calendar}
+#### Planner/Calendar
 
 The Planner (*change to GRID*?) view displays a basic calendar. Each row is one week, and the number of weeks can be changed by using the [View Header](#header) to select the desired date range.
 
 Drag and drop posts between dates to change their publication date. To change a post's publish *time*, use the [Quick Editor](#editor) by clicking a post (or by using the Quick Editor icon) and manually adjusting the post date/time as desired.
 (^^^MOVE TGHIS TO GENERAL VIEWS INSTRUCTIONS^^^)
 
-#### Diary/List {#list}
+#### Diary/List
 
 The *Diary* view arranges days into a vertical list, showing posts chronologically, with the earliest shown date on the top.
 
-### Sidebar {#sidebar}
+### Sidebar
 
 The Sidebar contains the main settings and options for Editorial Calendar.io, as well as the main Unscheduled Posts area.
 
 The Sidebar can be collapsed and expanded using the Toggle button toward the top right of the window to allow the main view to use the whole window.
 
-### Unscheduled Drafts {#unscheduled}
+### Unscheduled Drafts
 
 The *Unscheduled Drafts* area is a special list that lets you create and maage posts without* a post date. While tecnically all WordPress posts have dates, utilizing this area effectively ignores these dates, letting you create, arrange, and manage posts before you commit to a publication date.
 
@@ -51,7 +51,7 @@ Posts in this area, even if scheduled or even alread published, will automatical
 
 Posts in this area can also be marked as Private. (**MAKE SURE THIS STIL MAKES SENSE**)
 
-### Post Buttons {#buttons}
+### Post Buttons
 
     - Quick Edit
     - Schedule/Unschedule
@@ -65,9 +65,9 @@ The *Quick Editor* lets you change basic post details without directly from the 
 
 Posts in the main view (Planner/Diary) can be set to any status, with the exceptions that posts on past dates cannot have the "Scheduled" status, and posts in the Unscheduled Drafts list cannot be set to "Scheduled" or "Publish."
 
-### Filters {#filters}
+### Filters
 
-### Status {#filters-status}
+### Status
 
 Each post status can be selectively hidden in the main view by toggling the ON/OFF switch next to a Post Status.
 
