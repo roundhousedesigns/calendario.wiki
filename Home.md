@@ -8,9 +8,11 @@
     - [Diary/List](#diary-list)
 - [Sidebar](#sidebar)   
     - [Unscheduled Drafts](#unscheduled)
+    - [Post Buttons)(#post-buttons)
     - [View Mode](#view-mode)
     - [Filters](#filters)
         - [Post Status](#post-status)
+- 
 ---
 ### Quick Start
 
