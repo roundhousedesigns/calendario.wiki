@@ -53,6 +53,16 @@ Posts in this area, even if scheduled or even alread published, will automatical
 
 Posts in this area can also be marked as Private. (**MAKE SURE THIS STIL MAKES SENSE**)
 
+### Filters
+
+#### Status
+
+Each post status can be selectively hidden in the main view by toggling the ON/OFF switch next to a Post Status.
+
+Each Post Status is color-coded, and can be customized. To change a Post Status' color scheme, click the solid-color circle next to it, and choose an alternative. Your choice will automatically be saved.
+
+To reset the Post Status color scheme to its default setting, click the "Reset Colors" link below the list.
+
 ### Post Buttons
 
     - Quick Edit
@@ -66,13 +76,3 @@ Posts in this area can also be marked as Private. (**MAKE SURE THIS STIL MAKES S
 The *Quick Editor* lets you change basic post details without directly from the Planner or Diary. Editable data includes the post date/time, post status, *COMMENTS ON/OFF?*, Categories and Tags, and the post excerpt.
 
 Posts in the main view (Planner/Diary) can be set to any status, with the exceptions that posts on past dates cannot have the "Scheduled" status, and posts in the Unscheduled Drafts list cannot be set to "Scheduled" or "Publish."
-
-### Filters
-
-#### Status
-
-Each post status can be selectively hidden in the main view by toggling the ON/OFF switch next to a Post Status.
-
-Each Post Status is color-coded, and can be customized. To change a Post Status' color scheme, click the solid-color circle next to it, and choose an alternative. Your choice will automatically be saved.
-
-To reset the Post Status color scheme to its default setting, click the "Reset Colors" link below the list.
