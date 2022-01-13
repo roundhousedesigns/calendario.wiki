@@ -19,7 +19,7 @@
 Posts are arranged visually on the calendar. To change a post's date (past, present, or future), simply drag it to another date, or to the **Unscheduled Drafts** list.
 
 Use the **Unscheduled Drafts** list to manage posts you'd like to keep unpublished. Use it for notes, post ideas, as a staging area -- anything you'd like! Posts in this area will be held from publication. Posts that are already public or are scheduled ("future") will automatically become drafts.
-
+---
 ### Views
 
 There are 2 main views: The *Planner* (weekly/monthly) and the *Diary* (list). Both views are fully drag-and-droppable, with a customizable date range.
@@ -36,7 +36,7 @@ Drag and drop posts between dates to change their publication date. To change a 
 #### Diary/List
 
 The *Diary* view arranges days into a vertical list, showing posts chronologically, with the earliest shown date on the top.
-
+---
 ### Sidebar
 
 The Sidebar contains the main settings and options for Editorial Calendar.io, as well as the main Unscheduled Posts area.
@@ -62,7 +62,7 @@ Each post status can be selectively hidden in the main view by toggling the ON/O
 Each Post Status is color-coded, and can be customized. To change a Post Status' color scheme, click the solid-color circle next to it, and choose an alternative. Your choice will automatically be saved.
 
 To reset the Post Status color scheme to its default setting, click the "Reset Colors" link below the list.
-
+---
 ### Post Buttons
 
     - Quick Edit
