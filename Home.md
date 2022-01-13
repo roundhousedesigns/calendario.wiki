@@ -4,8 +4,8 @@
 ### Table of Contents
 - Quick Start(#quick-start)
 - [Views](#views)
-    - [Planner/Calendar](#calendar)
-    - [Diary/List](#list)
+    - [Planner/Calendar](#planner-calendar)
+    - [Diary/List](#diary-list)
 - [Sidebar](#sidebar)   
     - [Unscheduled Drafts](#unscheduled)
     - [View Mode](#view-mode)
